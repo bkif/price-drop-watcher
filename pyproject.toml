@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "price-drop-watcher"
+version = "1.0.0"
+description = "HTML/JSON-LD price extractor and SQLite drop watcher"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["beautifulsoup4>=4.12.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
